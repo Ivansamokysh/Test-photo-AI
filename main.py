@@ -93,10 +93,6 @@ def train_model(
 # -------------------------------------------------
 
 def start_training(precision: str):
-    """
-    Вызывается из GUI
-    precision принимаем, но не используем (архитектурно правильно)
-    """
     train_model(
         precision="float32",
         epochs=5
@@ -104,11 +100,8 @@ def start_training(precision: str):
 
 
 def start_generation(precision: str):
-    """
-    Заглушка (если потом захочешь
-    использовать torch-модель отдельно)
-    """
     train_model(
         precision="float32",
         epochs=1
     )
+
